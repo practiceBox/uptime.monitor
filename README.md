@@ -13,5 +13,5 @@ This repository automatically checks the status of my websites at regular interv
 | **KanMind** | ![Status](https://img.shields.io/badge/Status-OFFLINE-critical?style=flat-square) | `0.00s` | DNS/Connection Error | ![Uptime](https://img.shields.io/static/v1?label=Uptime&message=0.0%25&color=red&style=flat-square) |
 | **Coderr** | ![Status](https://img.shields.io/badge/Status-OFFLINE-critical?style=flat-square) | `0.00s` | DNS/Connection Error | ![Uptime](https://img.shields.io/static/v1?label=Uptime&message=0.0%25&color=red&style=flat-square) |
 
-_Last updated: 01.12.2026 13:48 UTC_
+_Last updated: 02.12.2026 14:47 UTC_
 <!-- END_STATUS -->
